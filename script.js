@@ -1,1 +1,0 @@
-document.querySelectorAll('.contact-link,.backup-link').forEach(function(a){a.addEventListener('click',function(){if(typeof window.fbq==='function'){window.fbq('track','Contact',{contact_label:a.dataset.label||'contact'});}});});
